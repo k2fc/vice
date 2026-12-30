@@ -1141,10 +1141,6 @@ func (ac *Aircraft) ArrivalAirportLocation() math.Point2LL {
 	return ac.Nav.FlightState.ArrivalAirportLocation
 }
 
-func (ac *Aircraft) ATPAVolume() *av.ATPAVolume {
-	return ac.Nav.Approach.ATPAVolume
-}
-
 func (ac *Aircraft) MVAsApply() bool {
 	return !ac.OnApproach(true)
 }

@@ -23,7 +23,6 @@ type Approach struct {
 	// committed to.
 	Assigned         *av.Approach
 	AssignedId       string
-	ATPAVolume       *av.ATPAVolume
 	VisualReferences []*av.Approach // Reference approaches for non-charted visual approach
 	// RunwayApproaches are the instrument approaches to the runway of a
 	// non-charted visual approach. A direct to one of their fixes follows
@@ -209,7 +208,6 @@ func (nav *Nav) ExpectApproach(approach string, ea ExpectedApproach, runwayWaypo
 	nav.Approach = Approach{
 		Assigned:         ap,
 		AssignedId:       id,
-		ATPAVolume:       ea.ATPAVolume,
 		VisualReferences: ea.References,
 		RunwayApproaches: ea.RunwayApproaches,
 		ToAirport:        toAirport,

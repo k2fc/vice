@@ -230,9 +230,6 @@ func makeDerivedState(s *Sim) DerivedState {
 			VirtuallyControlled: ac.FlightPlan != nil &&
 				s.isVirtualController(ac.FlightPlan.TrackingController),
 		}
-		if vol := ac.ATPAVolume(); vol != nil {
-			rt.ATPAVolumeId = vol.Id
-		}
 
 		for _, wp := range ac.Nav.Waypoints {
 			rt.Route = append(rt.Route, wp.Location)
